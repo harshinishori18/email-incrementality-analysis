@@ -20,7 +20,9 @@ Men's email, Women's email and no email.
 - Decision rule: send only if expected incremental profit is positive.
 
 ## Results
-(your numbers, one chart, Tableau Public link)
+- The men's email raised conversion from 0.57% to 1.25% (95% CI for the lift: 0.50 to 0.86 points) and spend per customer from $0.65 to $1.42.
+- The women's email raised conversion from 0.57% to 0.88% (95% CI for the lift: 0.15 to 0.48 points) and spend per customer from $0.65 to $1.08.
+- All six tests stayed significant after Holm correction.
 
 ## Recommendation
 (three sentences: what to send, to whom, expected gain)
